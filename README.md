@@ -45,8 +45,6 @@ I work on payments at **Zepz**, the company behind **WorldRemit** and **Sendwave
 
 **In my free time** I build with AI agents too. They're how a spare-time project like the games above gets from an idea to something you can play.
 
-Before Zepz I helped build a music-streaming Android app, freelanced, and spent years making apps and websites for agencies and marketing teams. Before any of it, I was an adventure guide. 🏔️
-
 ### 🛠️ What I work with
 
 - **Mobile:** React Native · Expo · Kotlin Multiplatform · Jetpack Compose · Android · Swift / iOS
