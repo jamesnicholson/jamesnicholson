@@ -9,21 +9,21 @@ Little worlds for your phone. They're free and open right in the browser, with n
 <table>
   <tr>
     <td align="center" valign="top" width="33%">
-      <a href="https://jamesnicholson.github.io/swell-seeker/"><img src="images/swell-seeker.png" width="240" alt="Swell Seeker: a pixel-art surfer racing along a blue wave under a big sun"></a>
+      <a href="https://jamesnicholson.github.io/swell-seeker/"><img src="images/swell-seeker.png" width="240" alt="Swell Seeker: a pixel-art surfer launching off a wave into a sunset sky"></a>
       <h3><img src="images/icon-swell-seeker.svg" height="28" align="absmiddle" alt=""> Swell Seeker</h3>
       <p>Paddle out, catch a living, peeling wave, then carve, tuck into the barrel and launch off the lip.</p>
       <p><a href="https://jamesnicholson.github.io/swell-seeker/"><b>Go surfing →</b></a></p>
       <sub>Newest · early prototype<br>JavaScript · WebGL2</sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="https://jamesnicholson.github.io/pocket-port/"><img src="images/pocket-port.png" width="240" alt="Pocket Port: a cozy harbor town with a striped lighthouse and sailboats"></a>
+      <a href="https://jamesnicholson.github.io/pocket-port/"><img src="images/pocket-port.png" width="240" alt="Pocket Port: a golden-hour harbor town with a Ferris wheel and a cruise ship in the bay"></a>
       <h3><img src="images/icon-pocket-port.svg" height="28" align="absmiddle" alt=""> Pocket Port</h3>
       <p>Build piers, unload boats and send crates off by van and train, or just go fishing.</p>
       <p><a href="https://jamesnicholson.github.io/pocket-port/"><b>Open the harbor →</b></a></p>
       <sub>Cozy builder<br>JavaScript · HTML5 Canvas</sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="https://jamesnicholson.github.io/fatal-star-play/"><img src="images/fatal-star.png" width="240" alt="Fatal Star: a small white spaceship beside a ringed, stormy planet"></a>
+      <a href="https://jamesnicholson.github.io/fatal-star-play/"><img src="images/fatal-star.png" width="240" alt="Fatal Star: a small spaceship facing a giant skeleton boss in front of a ringed planet"></a>
       <h3><img src="images/icon-fatal-star.svg" height="28" align="absmiddle" alt=""> Fatal Star</h3>
       <p>Drift between star systems, mine asteroids, build outposts and level up your ship.</p>
       <p><a href="https://jamesnicholson.github.io/fatal-star-play/"><b>Take off →</b></a></p>
