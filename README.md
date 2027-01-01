@@ -4,12 +4,35 @@ I'm a senior mobile engineer in Cape Town with 18 years of experience. By day I 
 
 ### 🎮 Things you can play
 
-| | |
-|---|---|
-| 🚀 **[Fatal Star](https://jamesnicholson.github.io/fatal-star-play/)** | A pixel-art space exploration game for phones: fly between star systems, mine asteroid mazes, fight the Bonewake, build outposts and level up your ship. Built with Phaser 3 + TypeScript. |
-| ⚓ **[Pocket Port](https://jamesnicholson.github.io/pocket-port/)** | A cozy harbor-building tycoon for your phone: terraced islands, bridges, trains on rails, farm-goods trade and growing towns. A single HTML file on a canvas. |
+Little worlds for your phone. They're free and open right in the browser, with nothing to install.
 
-Both run in the browser and work best on a phone.
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <a href="https://jamesnicholson.github.io/swell-seeker/"><img src="images/swell-seeker.png" width="240" alt="Swell Seeker: a pixel-art surfer riding a blue wave at sunset"></a>
+      <h4>🌊 Swell Seeker</h4>
+      <p>Paddle out at golden hour, catch a living, peeling wave, then carve, tuck into the barrel and launch off the lip.</p>
+      <p><a href="https://jamesnicholson.github.io/swell-seeker/"><b>Go surfing →</b></a></p>
+      <sub>✨ Newest · early prototype<br>JavaScript · WebGL2</sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://jamesnicholson.github.io/pocket-port/"><img src="images/pocket-port.png" width="240" alt="Pocket Port: a pastel island harbor with small boats and a pier"></a>
+      <h4>⚓ Pocket Port</h4>
+      <p>Build piers, unload boats and send crates off by van and train. Go fishing while you wait for the next ship.</p>
+      <p><a href="https://jamesnicholson.github.io/pocket-port/"><b>Open the harbor →</b></a></p>
+      <sub>🐚 Cozy builder<br>JavaScript · HTML5 Canvas</sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://jamesnicholson.github.io/fatal-star-play/"><img src="images/fatal-star.png" width="240" alt="Fatal Star: a small white spaceship flying past a green pixel-art planet"></a>
+      <h4>🚀 Fatal Star</h4>
+      <p>Drift between pixel-art star systems, mine asteroids, build outposts and level up your ship. Just mind the Bonewake.</p>
+      <p><a href="https://jamesnicholson.github.io/fatal-star-play/"><b>Take off →</b></a></p>
+      <sub>🪐 Space exploration<br>TypeScript · Phaser 3</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><sub>Best played on a phone, with the sound on. 🎧</sub></p>
 
 ### 🛠️ What I work with
 
@@ -17,7 +40,7 @@ Both run in the browser and work best on a phone.
 **Languages:** Kotlin · Swift · TypeScript · JavaScript · Java
 **Libraries:** Ktor · Coroutines & Flow · Koin · Hilt · Room · Apollo GraphQL · Redux
 **Backend:** Node.js · GraphQL · Java Spring · PHP / Laravel · MySQL
-**Games:** Phaser · HTML5 Canvas · Unity · Godot
+**Games:** Phaser · WebGL · HTML5 Canvas · Unity · Godot
 
 ### 📫 Find me
 
