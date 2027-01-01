@@ -38,7 +38,7 @@ Little worlds for your phone. They're free and open right in the browser, with n
 
 I work on payments at **Zepz**, the company behind **WorldRemit** and **Sendwave**, taking features from design through to unit tests and release. I started on the WorldRemit app in React Native, then moved into Android on Sendwave. I also contribute to the Node.js and Java Spring services behind our GraphQL layer, and I enjoy code reviews, writing tests and pair programming.
 
-Before that I helped build a music-streaming Android app at Tencent Africa, freelanced, and spent years making apps and websites for agencies and marketing teams. Before any of it, I was an adventure guide. 🏔️
+Before that I helped build a music-streaming Android app, freelanced, and spent years making apps and websites for agencies and marketing teams. Before any of it, I was an adventure guide. 🏔️
 
 ### 🛠️ What I work with
 
