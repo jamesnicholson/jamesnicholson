@@ -6,33 +6,40 @@ I'm a senior software engineer in Cape Town who builds mobile apps, mostly in **
 
 Little worlds for your phone. They're free and open right in the browser, with nothing to install.
 
-<table>
-  <tr>
-    <td align="center" valign="top" width="33%">
-      <a href="https://jamesnicholson.github.io/swell-seeker/"><img src="images/swell-seeker.png" width="240" alt="Swell Seeker: a pixel-art surfer launching off a wave into a sunset sky"></a>
-      <h3><img src="images/icon-swell-seeker.svg" height="28" align="absmiddle" alt=""> Swell Seeker</h3>
-      <p>Paddle out, catch a living, peeling wave, then carve, tuck into the barrel and launch off the lip.</p>
-      <p><a href="https://jamesnicholson.github.io/swell-seeker/"><b>Go surfing →</b></a></p>
-      <sub>Newest · early prototype<br>JavaScript · WebGL2</sub>
-    </td>
-    <td align="center" valign="top" width="33%">
-      <a href="https://jamesnicholson.github.io/pocket-port/"><img src="images/pocket-port.png" width="240" alt="Pocket Port: a golden-hour harbor town with a Ferris wheel and a cruise ship in the bay"></a>
-      <h3><img src="images/icon-pocket-port.svg" height="28" align="absmiddle" alt=""> Pocket Port</h3>
-      <p>Build piers, unload boats and send crates off by van and train, or just go fishing.</p>
-      <p><a href="https://jamesnicholson.github.io/pocket-port/"><b>Open the harbor →</b></a></p>
-      <sub>Cozy builder<br>JavaScript · HTML5 Canvas</sub>
-    </td>
-    <td align="center" valign="top" width="33%">
-      <a href="https://jamesnicholson.github.io/fatal-star-play/"><img src="images/fatal-star.png" width="240" alt="Fatal Star: a small spaceship facing a giant skeleton boss in front of a ringed planet"></a>
-      <h3><img src="images/icon-fatal-star.svg" height="28" align="absmiddle" alt=""> Fatal Star</h3>
-      <p>Drift between star systems, mine asteroids, build outposts and level up your ship.</p>
-      <p><a href="https://jamesnicholson.github.io/fatal-star-play/"><b>Take off →</b></a></p>
-      <sub>Space exploration<br>TypeScript · Phaser 3</sub>
-    </td>
-  </tr>
-</table>
+<p>
+<a href="https://jamesnicholson.github.io/swell-seeker/"><img src="images/swell-seeker.png" align="left" width="112" alt="Swell Seeker: a pixel-art surfer launching off a wave into a sunset sky"></a>
+<img src="images/icon-swell-seeker.svg" height="24" align="absmiddle" alt=""> <b>Swell Seeker</b><br>
+<sub>Newest · early prototype</sub><br>
+<sub>JavaScript · WebGL2</sub><br>
+<a href="https://jamesnicholson.github.io/swell-seeker/"><b>Go surfing →</b></a>
+<br clear="all">
+</p>
 
-<p align="center"><sub>Best played on a phone, with the sound on. 🎧</sub></p>
+Paddle out, catch a living, peeling wave, then carve, tuck into the barrel and launch off the lip.
+
+<p>
+<a href="https://jamesnicholson.github.io/pocket-port/"><img src="images/pocket-port.png" align="left" width="112" alt="Pocket Port: a golden-hour harbor town with a Ferris wheel and a cruise ship in the bay"></a>
+<img src="images/icon-pocket-port.svg" height="24" align="absmiddle" alt=""> <b>Pocket Port</b><br>
+<sub>Cozy builder</sub><br>
+<sub>JavaScript · HTML5 Canvas</sub><br>
+<a href="https://jamesnicholson.github.io/pocket-port/"><b>Open the harbor →</b></a>
+<br clear="all">
+</p>
+
+Build piers, unload boats and send crates off by van and train, or just go fishing.
+
+<p>
+<a href="https://jamesnicholson.github.io/fatal-star-play/"><img src="images/fatal-star.png" align="left" width="112" alt="Fatal Star: a small spaceship facing a giant skeleton boss in front of a ringed planet"></a>
+<img src="images/icon-fatal-star.svg" height="24" align="absmiddle" alt=""> <b>Fatal Star</b><br>
+<sub>Space exploration</sub><br>
+<sub>TypeScript · Phaser 3</sub><br>
+<a href="https://jamesnicholson.github.io/fatal-star-play/"><b>Take off →</b></a>
+<br clear="all">
+</p>
+
+Drift between star systems, mine asteroids, build outposts and level up your ship.
+
+<p><sub>Best played on a phone, with the sound on. 🎧</sub></p>
 
 ### 💼 My day to day
 
