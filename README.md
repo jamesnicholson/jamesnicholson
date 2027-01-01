@@ -1,6 +1,6 @@
 ## Hi, I'm James 👋
 
-I'm a senior mobile engineer in Cape Town with 18 years of experience. By day I build cross-platform consumer payments apps in **Kotlin Multiplatform**, **React Native**, **Jetpack Compose** and **Swift**. In my spare time I make small games for phones.
+I'm a senior software engineer in Cape Town who builds mobile apps, mostly in **React Native** and **TypeScript**, and more and more in **Kotlin**. I've been making things for the web and phones for 18 years. In my spare time I make small, cozy games.
 
 ### 🎮 Things you can play
 
@@ -34,13 +34,19 @@ Little worlds for your phone. They're free and open right in the browser, with n
 
 <p align="center"><sub>Best played on a phone, with the sound on. 🎧</sub></p>
 
+### 💼 The day job
+
+I work on payments at **Zepz**, the company behind **WorldRemit** and **Sendwave**, taking features from design through to unit tests and release. I started on the WorldRemit app in React Native, then moved into Android on Sendwave. I also contribute to the Node.js and Java Spring services behind our GraphQL layer, and I enjoy code reviews, writing tests and pair programming.
+
+Before that I helped build a music-streaming Android app at Tencent Africa, freelanced, and spent years making apps and websites for agencies and marketing teams. Before any of it, I was an adventure guide. 🏔️
+
 ### 🛠️ What I work with
 
-**Mobile:** Kotlin Multiplatform · Compose Multiplatform · Jetpack Compose · Swift / iOS · React Native · Expo
-**Languages:** Kotlin · Swift · TypeScript · JavaScript · Java
-**Libraries:** Ktor · Coroutines & Flow · Koin · Hilt · Room · Apollo GraphQL · Redux
-**Backend:** Node.js · GraphQL · Java Spring · PHP / Laravel · MySQL
-**Games:** Phaser · WebGL · HTML5 Canvas · Unity · Godot
+- **Mobile:** React Native · Expo · Kotlin Multiplatform · Jetpack Compose · Android · Swift / iOS
+- **Languages:** TypeScript · JavaScript · Kotlin · Java · Swift · PHP
+- **Web:** React · Redux · Apollo GraphQL · HTML / CSS
+- **Backend:** Node.js · GraphQL · Java Spring · SQL · Docker
+- **Games:** Phaser · WebGL · HTML5 Canvas · Unity · Godot
 
 ### 📫 Find me
 
